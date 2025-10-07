@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bem Vindo - Auto Peças Express</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pagamento.css">
+  <script src="../js/menu.js"></script>
+
+</head>
+
+<body>
+    <main-header></main-header>
+
+  <main>
+
+    <div class="caminho-ativo-P">
+      <span>Carrinho ></span>
+      <span>Identificação ></span>
+      <span>Entrega ></span>
+      <span class="ativo-pagamento">Pagamento</span>
+    </div>
+
+    <main class="conteudo-pagamento-H2">
+      <h2>ENTREGA</h2>
+      <div class="entrega-box-pagamento">
+        <div class="coluna-esquerda-pagamento">
+
+          <div class="radio-group-P">
+            <input type="radio" id="receber" name="tipo-entrega" checked>
+            <label for="receber">Receber Entrega</label>
+          </div>
+
+          <div class="checkout-grid">
+            <section>
+              <h2 class="section-title">PAGAMENTO</h2>
+              <address class="checkout-address">
+                Rua Andaraí, 839<br />
+                Vila Maria<br />
+                São Paulo - SP<br />
+                CEP: 02117-000
+              </address>
+
+              <div class="checkout-shipping">
+                <p class="shipping-title">Transportadora</p>
+                <p class="shipping-info">Entrega de 2 a 5 Dias Úteis</p>
+              </div>
+
+              <div class="pagamento-opcoes">
+                <p class="pagamento-title">Escolha a forma de Pagamento:</p>
+                <div class="pagamento-buttons">
+                  <button class="btn boleto">BOLETO</button>
+                  <button class="btn pix">PIX - Instantâneo<br />Ganhe Desconto</button>
+                  <button class="btn credito">Cartão de Crédito<br />Parcele em 10x</button>
+                </div>
+              </div>
+
+              
+<!-- Formulário do cartão -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Informações do Cartão</h2>
+      <br>
+      <form id="form">
+          <div class="form-group">
+              <label for="numero">Número do Cartão</label>
+              <input type="text" id="numero" placeholder="1234 5678 9012 3456" required>
+          </div>
+          <div class="form-group">
+              <label for="titular">Nome do Titular</label>
+              <input type="text" id="titular" placeholder="Nome do titular" required>
+          </div>
+          <div class="form-group">
+              <label for="validade">Validade (MM/AA)</label>
+              <input type="text" id="validade" placeholder="MM/AA" required>
+          </div>
+          <div class="form-group">
+              <label for="cvv">CVV</label>
+              <input type="text" id="cvv" placeholder="***" required>
+          </div>
+          <div class="form-actions">
+              <button type="submit" class="btn-confirmar">Confirmar</button>
+              <button type="button" class="btn-cancelar" onclick="fecharModal()">Cancelar</button>
+          </div>
+      </form>
+  </div>
+</div>
+
+    <!-- Mensagem de sucesso -->
+    <div id="sucesso" class="sucesso">
+      <p>Sucesso! Cartão pronto para uso.</p>
+  </div>
+
+
+
+
+
+            </section>
+
+            <section class="products-section">
+              <h3 class="products-title">Produtos</h3>
+              <ul class="products-list">
+                <li class="product-item">
+                  <span>Lâmpada 12v 60/55w H4 Máscara Marília (5x)</span>
+                  <p class="valor">R$ 45,90</p>
+                </li>
+                <li class="product-item">
+                  <span>Farol de Milha Quadrado Universal (2x)</span>
+                  <p class="valor">R$ 49,90</p>
+                </li>
+                <li class="product-item">
+                  <span>Terminal de Direção Duplo Par (2x)</span>
+                  <p class="valor">R$ 144,90</p>
+                </li>
+                <hr />
+                <li class="product-total">
+                  <span>SubTotal (9 itens)</span>
+                  <span>R$ 713,80</span>
+                </li>
+              </ul>
+              <button class="btn-finalizar">FINALIZAR COMPRA</button>
+            </section>
+          </div>
+          <br><br>
+
+
+
+    </main>
+    <main-footer></main-footer>
+    <script src="../js/header.js"></script>
+    <script src="../js/footer.js"></script>
+
+    
+</body>

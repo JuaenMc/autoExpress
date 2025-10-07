@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bem Vindo - Auto Peças Express</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/entrega.css">
+  <script src="../js/menu.js"></script>
+</head>
+ <main-header></main-header>
+<body>
+ 
+
+  <div class="caminho-ativo-E">
+    <span>Carrinho ></span>
+    <span>Identificação ></span>
+    <span class="ativo-entrega">Entrega ></span>
+    <span>Pagamento</span>
+  </div>
+
+  <main class="conteudo-entrega">
+    <h2>ENTREGA</h2>
+    <div class="entrega-box-entrega">
+      <div class="coluna-esquerda-entrega">
+
+        <div class="radio-group-E">
+          <input type="radio" id="receber" name="tipo-entrega" checked>
+          <label for="receber">Receber Entrega</label>
+        </div>
+
+        <div class="endereco">
+          <p><strong>Endereço Selecionado</strong>
+            <span class="link">inserir novo endereço</span>
+          </p>
+          <p>Fulano de TAL</p>
+          <p>Rua Andaraí, 839</p>
+          <p>Vila Maria</p>
+          <p>São Paulo - SP</p>
+          <p>CEP: 02117-000</p>
+        </div>
+      </div>
+
+      <div class="coluna-direita">
+        <div class="opcao-entrega">
+          <div>
+            <p><strong>Entrega Normal</strong></p>
+            <p>R$ 26,00</p>
+            <p>5 A 7 DIAS ÚTEIS</p>
+          </div>
+          <input type="radio" name="frete" checked>
+        </div>
+
+        <div class="opcao-entrega">
+          <div>
+            <p><strong>Entrega Rapida</strong></p>
+            <p>R$ 43,00</p>
+            <p>2 DIAS ÚTEIS</p>
+          </div>
+          <input type="radio" name="frete">
+        </div>
+
+        <button class="botao-avancar"> <a href="pagamento.html">AVANÇAR</a></button>
+      </div>
+    </div>
+
+
+  </main>
+
+  <main-footer></main-footer>
+  <script src="../js/header.js"></script>
+  <script src="../js/footer.js"></script>
+</body>

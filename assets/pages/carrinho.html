@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/carrinho.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <script type="text/javascript" src="../js/carinho.js"></script>
+  <script src="../js/menu.js"></script>
+  <title>Carrinho | E-Commerce </title>
+</head>
+
+<body>
+  <main-header></main-header>
+  
+  <div class="caminho-ativo-P">
+    <span  class="ativo-pagamento">Carrinho ></span>
+    <span>Identificação ></span>
+    <span>Entrega ></span>
+    <span>Pagamento</span>
+  </div>
+
+
+  <table class="cart-table">
+    <thead>
+      <th class="head-item col-1">produtos</th>
+      <th class="head-item col-2">Preço</th>
+      <th class="head-item col-3">Quantidade</th>
+    </thead>
+    <tbody>
+      <tr class="cart-product">
+        <td class="product-indentification">
+          <img class="product-imagem" src="../images/produtos/produtos/disco-de-freio.jpg" alt="">
+          <strong class="product-title">Disco de freio</strong>
+        </td>
+        <td class="product-price">
+          <span>R$300,00</span>
+        </td>
+        <td>
+          <input class="product-qtd" type="number" value="1" min="1">
+          <button class="remove-button">Remover</button>
+        </td>
+      </tr>
+      <tr class="cart-product">
+        <td class.product-indentification">
+          <img class="product-imagem" src="../images/produtos/produtos/disco-de-freio.jpg" alt="">
+          <strong class="product-title">Kit Embreagem palio</strong>
+        </td>
+        <td class="product-price">
+          <span>R$575,00</span>
+        </td>
+        <td>
+          <input class="product-qtd" type="number" value="1" min="1">
+          <button class="remove-button">Remover</button>
+        </td>
+      </tr>
+      <tr class="cart-product">
+        <td class="product-indentification">
+          <img class="product-imagem" src="../images/produtos/produtos/disco-de-freio.jpg" alt="">
+          <strong class="product-title">lampadas Fiesta</strong>
+        </td>
+        <td class="product-price">
+          <span>R$55,00</span>
+        </td>
+        <td>
+          <input class="product-qtd" type="number" value="1" min="1">
+          <button class="remove-button">Remover</button>
+        </td>
+
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr class="total">
+      </tr>
+    </tfoot>
+
+
+  </table>
+
+
+  <br>
+  <br>
+
+
+
+  <button type="button" class="final-button">
+    <a href="entrega.html">Finalizar Compra</a>
+  </button>
+
+  <main-footer></main-footer>
+
+  <script src="../js/header.js"></script>
+  <script src="../js/footer.js"></script>
+
+</body>
+
+</html>
